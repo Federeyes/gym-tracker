@@ -1,8 +1,9 @@
 import { useState } from 'preact/hooks';
 import {
   DAYS, DAY_ORDER, SAMPLE_ROUTINE, TYPES, defaultRepsForGoal, fmtKg, fmtRest, itemFromCatalog,
-  normalizeItem, recommendedRest, restRangeText, toNum,
+  normalizeItem, recommendedRest, repsText, restRangeText, toNum,
 } from './logic.js';
+import { ImportSheet } from './importui.jsx';
 import { Muscles, NumInput, Sheet } from './components.jsx';
 import { ExercisePicker, ExerciseSheet, MUSCLE_GROUPS, byId, findEx } from './exercise.jsx';
 
@@ -13,6 +14,7 @@ export function RoutineScreen({ data, update, toast }) {
   const [picking, setPicking] = useState(false);
   const [info, setInfo] = useState(null);
   const [copying, setCopying] = useState(false);
+  const [importing, setImporting] = useState(false);
   const routine = data.routines[day];
   const empty = DAY_ORDER.every((d) => !data.routines[d].items.length);
 
@@ -58,6 +60,7 @@ export function RoutineScreen({ data, update, toast }) {
     <div>
       <h1>Mi rutina</h1>
       <p class="muted">Elegí el día y cargá los ejercicios en el orden en que los hacés.</p>
+      <button class="btn block" onClick={() => setImporting(true)}>📥 Importar rutina desde texto o foto</button>
       <div class="chips" style={{ margin: '10px 0' }}>
         {DAY_ORDER.map((d) => (
           <button
@@ -95,8 +98,9 @@ export function RoutineScreen({ data, update, toast }) {
               {ex && <img class="thumb" src={ex.images[0]} alt="" onClick={() => setInfo({ ex, reps: it.reps })} />}
               <div class="grow" onClick={() => setEditing(i)}>
                 <h3>{i + 1}. {it.name}</h3>
+                {it.group && <span class="tag prim">Superserie {it.group.replace('ss', '')}</span>}
                 <div>
-                  {it.sets} × {it.reps} reps · {it.weight ? fmtKg(it.weight) : 'sin peso'} · descanso {fmtRest(it.rest)}
+                  {it.sets} × {repsText(it.reps, it.repsMax)} reps · {it.weight ? fmtKg(it.weight) : 'sin peso'} · descanso {fmtRest(it.rest)}
                 </div>
               </div>
             </div>
@@ -146,6 +150,17 @@ export function RoutineScreen({ data, update, toast }) {
         />
       )}
       {info && <ExerciseSheet ex={info.ex} reps={info.reps} onClose={() => setInfo(null)} />}
+      {importing && (
+        <ImportSheet
+          data={data}
+          update={update}
+          toast={toast}
+          onClose={(wd) => {
+            setImporting(false);
+            if (wd != null) setDay(wd);
+          }}
+        />
+      )}
       {copying && (
         <Sheet title={`Copiar ${DAYS[day]} a…`} onClose={() => setCopying(false)}>
           <p class="muted">Reemplaza la rutina del día que elijas.</p>
@@ -199,20 +214,34 @@ function ItemEditor({ item, onClose, onSave, onDelete }) {
       {ex && (
         <button class="btn small ghost" onClick={() => setSwap(true)}>🔁 Cambiar por otro ejercicio parecido</button>
       )}
-      <div class="grid3" style={{ marginTop: 8 }}>
+      <div class="grid2" style={{ marginTop: 8 }}>
         <label class="field">
           <span>Series</span>
           <NumInput value={it.sets} onChange={(v) => set('sets', v)} />
         </label>
         <label class="field">
-          <span>Repeticiones</span>
-          <NumInput value={it.reps} onChange={(v) => set('reps', v)} />
-        </label>
-        <label class="field">
           <span>Peso (kg)</span>
           <NumInput value={it.weight} onChange={(v) => set('weight', v)} />
         </label>
+        <label class="field">
+          <span>Repeticiones (mín.)</span>
+          <NumInput value={it.reps} onChange={(v) => set('reps', v)} />
+        </label>
+        <label class="field">
+          <span>Hasta (opcional)</span>
+          <NumInput value={it.repsMax || ''} placeholder="ej. 12" onChange={(v) => set('repsMax', v)} />
+        </label>
       </div>
+      <small class="muted">Con un rango (ej. 8 a 12), la app te sugiere subir el peso cuando llegues al máximo en todas las series.</small>
+      <label class="field">
+        <span>Superserie</span>
+        <select value={it.group} onChange={(e) => set('group', e.target.value)}>
+          <option value="">No (normal)</option>
+          {[1, 2, 3, 4, 5, 6].map((n) => (
+            <option key={n} value={`ss${n}`}>Superserie {n}: alternar con el ejercicio pegado que tenga el mismo número</option>
+          ))}
+        </select>
+      </label>
       <label class="field">
         <span>Tipo de ejercicio</span>
         <select value={it.type} onChange={(e) => set('type', e.target.value)}>

@@ -69,6 +69,10 @@ export function normalizeItem(it) {
     type: it.type === 'aislamiento' ? 'aislamiento' : 'compuesto',
     sets: clampInt(it.sets, 1, 20, 3),
     reps: clampInt(it.reps, 1, 100, 10),
+    // Rango de repeticiones (ej. 8-10): reps es el mínimo y repsMax el máximo (0 = sin rango).
+    repsMax: clampInt(it.repsMax, 0, 100, 0) > clampInt(it.reps, 1, 100, 10) ? clampInt(it.repsMax, 0, 100, 0) : 0,
+    // Superserie: ejercicios seguidos con el mismo grupo se hacen alternados, sin descanso entre ellos.
+    group: typeof it.group === 'string' ? it.group : '',
     weight: toNum(it.weight, 0),
     rest: clampInt(it.rest, 0, 900, 90),
     notes: typeof it.notes === 'string' ? it.notes : '',
@@ -158,7 +162,9 @@ export function progressionHint(item, sessions, step = 2.5) {
   if (!last) return null;
   const done = last.entry.sets.filter((s) => s.done);
   if (done.length < item.sets) return null;
-  const allReps = done.every((s) => toNum(s.reps) >= item.reps);
+  // Doble progresión: con rango (ej. 8-10) se sube el peso al llegar al máximo en todas las series.
+  const top = item.repsMax || item.reps;
+  const allReps = done.every((s) => toNum(s.reps) >= top);
   const minW = Math.min(...done.map((s) => toNum(s.weight)));
   if (allReps && minW >= item.weight && item.weight > 0) {
     return { type: 'up', weight: Math.round((minW + step) * 100) / 100 };
@@ -183,6 +189,8 @@ export function startSession(data, weekday) {
       type: it.type,
       rest: it.rest,
       targetReps: it.reps,
+      targetRepsMax: it.repsMax || 0,
+      group: it.group || '',
       targetWeight: it.weight,
       sets: Array.from({ length: it.sets }, () => ({
         reps: it.reps,
@@ -194,13 +202,38 @@ export function startSession(data, weekday) {
 }
 
 // Primer serie pendiente, en orden estricto.
+// Bloques de ejercicios: cada superserie (mismo grupo, seguidos) es un bloque.
+export function blocks(entries) {
+  const out = [];
+  entries.forEach((e, i) => {
+    const last = out[out.length - 1];
+    if (e.group && last && entries[last[0]].group === e.group) last.push(i);
+    else out.push([i]);
+  });
+  return out;
+}
+
+// Próxima serie pendiente, en orden estricto. En una superserie alterna: A1, B1, A2, B2…
 export function nextPending(active) {
   if (!active) return null;
-  for (let e = 0; e < active.entries.length; e++) {
-    const s = active.entries[e].sets.findIndex((x) => !x.done);
-    if (s !== -1) return { e, s };
+  for (const b of blocks(active.entries)) {
+    const max = Math.max(...b.map((i) => active.entries[i].sets.length));
+    for (let s = 0; s < max; s++) {
+      for (const e of b) {
+        const set = active.entries[e].sets[s];
+        if (set && !set.done) return { e, s };
+      }
+    }
   }
   return null;
+}
+
+export function sameBlock(entries, a, b) {
+  return blocks(entries).some((bl) => bl.includes(a) && bl.includes(b));
+}
+
+export function repsText(reps, repsMax) {
+  return repsMax && repsMax > reps ? `${reps}-${repsMax}` : `${reps}`;
 }
 
 export function sessionStats(session) {

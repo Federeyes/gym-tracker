@@ -4,3 +4,4 @@ dist/
 *.jks
 tmp-images/
 android/app/release/
+public/ocr/

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import {
   DAYS, DAY_ORDER, fmtKg, fmtRest, fmtTime, lastPerformance, nextPending, progressionHint,
-  recommendedRest, restRangeText, sessionStats, startSession, toNum,
+  recommendedRest, repsText, restRangeText, sameBlock, sessionStats, startSession, toNum,
 } from './logic.js';
 import { Muscles, NumInput, Sheet } from './components.jsx';
 import { ExerciseSheet, findEx } from './exercise.jsx';
@@ -61,7 +61,7 @@ export function TodayScreen({ data, update, timer, toast, go }) {
                 {ex && <img class="thumb" src={ex.images[0]} alt="" />}
                 <div class="grow">
                   <h3>{i + 1}. {it.name}</h3>
-                  <small>{it.sets} × {it.reps} · {it.weight ? fmtKg(it.weight) : 'sin peso'} · descanso {fmtRest(it.rest)}</small>
+                  <small>{it.sets} × {repsText(it.reps, it.repsMax)} · {it.weight ? fmtKg(it.weight) : 'sin peso'} · descanso {fmtRest(it.rest)}</small>
                   <Muscles primary={it.primary} />
                 </div>
               </div>
@@ -115,18 +115,29 @@ function Workout({ data, update, timer, toast }) {
       }
     });
     if (!willBeDone) return;
-    // Arranca el descanso automáticamente.
+    // Arranca el descanso automáticamente, según lo que toca después.
     const e = a.entries[ei];
-    const remaining = e.sets.filter((x, i) => !x.done && i !== si).length;
-    const nextEntry = a.entries.slice(ei + 1).find((x) => x.sets.some((y) => !y.done));
-    if (remaining > 0) {
-      timer.start(e.rest, `Próximo: ${e.name}, serie ${e.sets.length - remaining + 1}`);
-    } else if (nextEntry) {
-      const rest = Math.max(e.rest, nextEntry.rest);
-      timer.start(rest, `Próximo ejercicio: ${nextEntry.name}`);
-    } else {
+    const after = structuredClone(a);
+    after.entries[ei].sets[si].done = true;
+    const nx = nextPending(after);
+    if (!nx) {
       timer.stop();
       toast('¡Terminaste todas las series! 💪');
+      return;
+    }
+    const ne = a.entries[nx.e];
+    if (nx.e !== ei && sameBlock(a.entries, ei, nx.e)) {
+      // Superserie: sin descanso entre los ejercicios del par.
+      timer.stop();
+      toast(`Superserie: seguí sin descanso con ${ne.name}`);
+      return;
+    }
+    // Al final de una superserie se descansa lo del ejercicio más exigente del grupo.
+    const groupRest = Math.max(...a.entries.filter((x, i) => sameBlock(a.entries, ei, i)).map((x) => x.rest));
+    if (nx.e === ei || sameBlock(a.entries, ei, nx.e)) {
+      timer.start(groupRest, `Próximo: ${ne.name}, serie ${nx.s + 1}`);
+    } else {
+      timer.start(Math.max(groupRest, ne.rest), `Próximo ejercicio: ${ne.name}`);
     }
   };
 
@@ -180,7 +191,7 @@ function Workout({ data, update, timer, toast }) {
       {a.entries.map((e, ei) => {
         const ex = findEx(e);
         const last = lastPerformance(data.sessions, e.name);
-        const hint = progressionHint({ name: e.name, sets: e.sets.length, reps: e.targetReps, weight: e.targetWeight }, data.sessions, data.settings.weightStep);
+        const hint = progressionHint({ name: e.name, sets: e.sets.length, reps: e.targetReps, repsMax: e.targetRepsMax, weight: e.targetWeight }, data.sessions, data.settings.weightStep);
         const isCur = next && next.e === ei;
         const allDone = e.sets.every((s) => s.done);
         return (
@@ -189,7 +200,8 @@ function Workout({ data, update, timer, toast }) {
               {ex && <img class="thumb" src={ex.images[0]} alt="" onClick={() => setInfo({ ei, ex })} />}
               <div class="grow">
                 <h3>{ei + 1}. {e.name}</h3>
-                <small>Objetivo: {e.sets.length} × {e.targetReps}{e.targetWeight ? ` · ${fmtKg(e.targetWeight)}` : ''} · descanso {fmtRest(e.rest)}</small>
+                {e.group && <span class="tag prim">Superserie {e.group.replace('ss', '')}</span>}
+                <small>Objetivo: {e.sets.length} × {repsText(e.targetReps, e.targetRepsMax)}{e.targetWeight ? ` · ${fmtKg(e.targetWeight)}` : ''} · descanso {fmtRest(e.rest)}</small>
                 {e.originalName && <div class="last">En lugar de: {e.originalName}</div>}
               </div>
             </div>
@@ -200,7 +212,7 @@ function Workout({ data, update, timer, toast }) {
               </div>
             )}
             {hint && !allDone && (
-              <div class="hint">💡 La última vez completaste todo. Probá subir a {fmtKg(hint.weight)}.</div>
+              <div class="hint">💡 La última vez llegaste a {e.targetRepsMax || e.targetReps} reps en todas las series. Probá subir a {fmtKg(hint.weight)}.</div>
             )}
             <div class="sets">
               <div class="set-row set-head">
