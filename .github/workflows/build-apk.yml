@@ -1,0 +1,93 @@
+# Compila el APK de Android y lo publica en "Releases" para descargarlo desde el teléfono.
+# - En cada cambio a main: compila, firma con la llave guardada en los "secrets" y publica una versión nueva.
+# - En los pull requests: compila para comprobar que todo funciona (APK de prueba, no se publica).
+name: Compilar APK
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      APP_VERSION: 1.0.${{ github.run_number }}
+      VERSION_CODE: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Pruebas
+        run: npm test
+
+      - name: Compilar la app web
+        run: npm run build
+
+      - name: Copiar la app web al proyecto Android
+        run: npx cap sync android
+
+      - name: Preparar la llave de firma
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -n "$ANDROID_KEYSTORE_BASE64" ] && [ -n "$ANDROID_KEYSTORE_PASSWORD" ]; then
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/migym.keystore"
+            echo "KEYSTORE_PATH=$RUNNER_TEMP/migym.keystore" >> "$GITHUB_ENV"
+            echo "KEYSTORE_PASSWORD=$ANDROID_KEYSTORE_PASSWORD" >> "$GITHUB_ENV"
+            echo "SIGNED=true" >> "$GITHUB_ENV"
+            echo "Llave de firma encontrada."
+          else
+            echo "SIGNED=false" >> "$GITHUB_ENV"
+            echo "::warning::Faltan los secrets ANDROID_KEYSTORE_BASE64 / ANDROID_KEYSTORE_PASSWORD. Se compila un APK de prueba que NO se publica."
+          fi
+
+      - name: Compilar APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleRelease
+          cp app/build/outputs/apk/release/app-release.apk "$GITHUB_WORKSPACE/MiGym.apk"
+
+      - name: Guardar el APK como artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: MiGym-${{ env.APP_VERSION }}
+          path: MiGym.apk
+
+      - name: No publicar sin llave
+        if: github.event_name != 'pull_request' && env.SIGNED != 'true'
+        run: |
+          echo "::error::No se publica la versión porque falta la llave de firma (secrets). Ver el README."
+          exit 1
+
+      - name: Publicar versión
+        if: github.event_name != 'pull_request' && env.SIGNED == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$APP_VERSION" MiGym.apk \
+            --title "Mi Gym $APP_VERSION" \
+            --notes "Descargá **MiGym.apk** desde el teléfono e instalalo encima de la versión anterior. Tus datos se conservan." \
+            --latest
