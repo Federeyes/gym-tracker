@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.keystore
+*.jks
+tmp-images/
+android/app/release/

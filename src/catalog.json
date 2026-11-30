@@ -1,0 +1,2580 @@
+[
+ {
+  "id": "press-banca",
+  "name": "Press de banca con barra",
+  "pattern": "press-plano",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Acostate en el banco con los ojos debajo de la barra y los pies firmes en el piso.",
+   "Agarrá la barra un poco más ancho que los hombros, juntá los omóplatos y bajala controlada hasta tocar la parte media del pecho.",
+   "Empujá hacia arriba hasta estirar los brazos sin trabar los codos."
+  ],
+  "tip": "Codos a unos 45° del cuerpo, no abiertos a 90°: cuida los hombros.",
+  "images": [
+   "ex/press-banca-0.jpg",
+   "ex/press-banca-1.jpg"
+  ]
+ },
+ {
+  "id": "press-banca-mancuernas",
+  "name": "Press de banca con mancuernas",
+  "pattern": "press-plano",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Acostate con una mancuerna en cada mano a la altura del pecho.",
+   "Empujá hacia arriba hasta casi juntar las mancuernas.",
+   "Bajá despacio hasta sentir estiramiento en el pecho."
+  ],
+  "tip": "Permite más recorrido que la barra y trabaja cada lado por separado.",
+  "images": [
+   "ex/press-banca-mancuernas-0.jpg",
+   "ex/press-banca-mancuernas-1.jpg"
+  ]
+ },
+ {
+  "id": "press-banca-smith",
+  "name": "Press de banca en máquina Smith",
+  "pattern": "press-plano",
+  "equipment": "Máquina Smith",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Ubicá el banco para que la barra baje a la mitad del pecho.",
+   "Destrabá la barra y bajala controlada.",
+   "Empujá hasta estirar los brazos y volvé a trabar al terminar."
+  ],
+  "tip": "Buena opción si entrenás sin compañero que te asista.",
+  "images": [
+   "ex/press-banca-smith-0.jpg",
+   "ex/press-banca-smith-1.jpg"
+  ]
+ },
+ {
+  "id": "press-pecho-maquina",
+  "name": "Press de pecho en máquina",
+  "pattern": "press-plano",
+  "equipment": "Máquina",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Regulá el asiento para que las manijas queden a la altura del pecho.",
+   "Empujá hacia adelante hasta estirar los brazos.",
+   "Volvé despacio sin dejar que el peso golpee."
+  ],
+  "tip": "Ideal para principiantes o para llegar cerca del fallo con seguridad.",
+  "images": [
+   "ex/press-pecho-maquina-0.jpg",
+   "ex/press-pecho-maquina-1.jpg"
+  ]
+ },
+ {
+  "id": "flexiones",
+  "name": "Flexiones de brazos",
+  "pattern": "press-plano",
+  "equipment": "Peso corporal",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Manos apoyadas un poco más anchas que los hombros, cuerpo recto de cabeza a talones.",
+   "Bajá el pecho hasta casi tocar el piso.",
+   "Empujá hasta estirar los brazos."
+  ],
+  "tip": "Si te cuesta, apoyá las rodillas o las manos en un banco.",
+  "images": [
+   "ex/flexiones-0.jpg",
+   "ex/flexiones-1.jpg"
+  ]
+ },
+ {
+  "id": "press-pecho-polea",
+  "name": "Press de pecho en polea",
+  "pattern": "press-plano",
+  "equipment": "Polea",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Parate entre las poleas a la altura del pecho, un pie adelante.",
+   "Empujá las manijas hacia adelante hasta estirar los brazos.",
+   "Volvé controlado."
+  ],
+  "tip": "La tensión es constante en todo el recorrido.",
+  "images": [
+   "ex/press-pecho-polea-0.jpg",
+   "ex/press-pecho-polea-1.jpg"
+  ]
+ },
+ {
+  "id": "press-inclinado",
+  "name": "Press inclinado con barra",
+  "pattern": "press-inclinado",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Banco a 30–45°. Agarrá la barra un poco más ancho que los hombros.",
+   "Bajala hasta la parte alta del pecho.",
+   "Empujá hacia arriba."
+  ],
+  "tip": "Enfatiza la parte superior del pecho y el hombro anterior.",
+  "images": [
+   "ex/press-inclinado-0.jpg",
+   "ex/press-inclinado-1.jpg"
+  ]
+ },
+ {
+  "id": "press-inclinado-mancuernas",
+  "name": "Press inclinado con mancuernas",
+  "pattern": "press-inclinado",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Banco a 30–45°, mancuernas a la altura del pecho.",
+   "Empujá hacia arriba juntándolas al final.",
+   "Bajá despacio."
+  ],
+  "tip": "Un ángulo de 30° suele alcanzar para el pecho superior sin cargar tanto el hombro.",
+  "images": [
+   "ex/press-inclinado-mancuernas-0.jpg",
+   "ex/press-inclinado-mancuernas-1.jpg"
+  ]
+ },
+ {
+  "id": "press-inclinado-smith",
+  "name": "Press inclinado en máquina Smith",
+  "pattern": "press-inclinado",
+  "equipment": "Máquina Smith",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Banco inclinado debajo de la barra, que baje a la parte alta del pecho.",
+   "Destrabá y bajá controlado.",
+   "Empujá hacia arriba."
+  ],
+  "tip": "Más estable que la barra libre.",
+  "images": [
+   "ex/press-inclinado-smith-0.jpg",
+   "ex/press-inclinado-smith-1.jpg"
+  ]
+ },
+ {
+  "id": "press-inclinado-maquina",
+  "name": "Press inclinado en máquina",
+  "pattern": "press-inclinado",
+  "equipment": "Máquina",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Regulá el asiento para que las manijas queden a la altura de la parte alta del pecho.",
+   "Empujá hacia adelante y arriba.",
+   "Volvé despacio."
+  ],
+  "tip": "Alternativa segura al press inclinado libre.",
+  "images": [
+   "ex/press-inclinado-maquina-0.jpg",
+   "ex/press-inclinado-maquina-1.jpg"
+  ]
+ },
+ {
+  "id": "press-declinado",
+  "name": "Press declinado con barra",
+  "pattern": "press-plano",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Asegurá las piernas en el banco declinado.",
+   "Bajá la barra a la parte baja del pecho.",
+   "Empujá hasta estirar los brazos."
+  ],
+  "tip": "Pedí ayuda para sacar y dejar la barra.",
+  "images": [
+   "ex/press-declinado-0.jpg",
+   "ex/press-declinado-1.jpg"
+  ]
+ },
+ {
+  "id": "aperturas-mancuernas",
+  "name": "Aperturas con mancuernas",
+  "pattern": "apertura",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Acostate con las mancuernas arriba del pecho y los codos apenas flexionados.",
+   "Abrí los brazos en arco hasta sentir estiramiento en el pecho.",
+   "Cerrá el arco \"abrazando un árbol\"."
+  ],
+  "tip": "Usá poco peso: el codo debe quedar siempre un poco flexionado.",
+  "images": [
+   "ex/aperturas-mancuernas-0.jpg",
+   "ex/aperturas-mancuernas-1.jpg"
+  ]
+ },
+ {
+  "id": "aperturas-inclinadas",
+  "name": "Aperturas inclinadas con mancuernas",
+  "pattern": "apertura",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Banco a 30°, mancuernas arriba del pecho.",
+   "Abrí en arco con los codos levemente flexionados.",
+   "Volvé a cerrar arriba."
+  ],
+  "tip": "Trabaja más la parte superior del pecho.",
+  "images": [
+   "ex/aperturas-inclinadas-0.jpg",
+   "ex/aperturas-inclinadas-1.jpg"
+  ]
+ },
+ {
+  "id": "peck-deck",
+  "name": "Aperturas en máquina (peck deck)",
+  "pattern": "apertura",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Sentate con la espalda apoyada y los brazos en las almohadillas o manijas.",
+   "Juntá los brazos adelante apretando el pecho.",
+   "Abrí despacio hasta sentir estiramiento."
+  ],
+  "tip": "Fácil de aprender y muy segura para llegar al fallo.",
+  "images": [
+   "ex/peck-deck-0.jpg",
+   "ex/peck-deck-1.jpg"
+  ]
+ },
+ {
+  "id": "cruce-poleas",
+  "name": "Cruce de poleas",
+  "pattern": "apertura",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Poleas altas, un paso adelante con el torso levemente inclinado.",
+   "Llevá las manos hacia abajo y al centro en arco.",
+   "Volvé controlado hasta sentir estiramiento."
+  ],
+  "tip": "Cambiando la altura de las poleas trabajás distintas zonas del pecho.",
+  "images": [
+   "ex/cruce-poleas-0.jpg",
+   "ex/cruce-poleas-1.jpg"
+  ]
+ },
+ {
+  "id": "fondos-pecho",
+  "name": "Fondos en paralelas",
+  "pattern": "fondos",
+  "equipment": "Peso corporal",
+  "type": "compuesto",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Sostenete en las paralelas con los brazos estirados.",
+   "Inclinate un poco hacia adelante y bajá flexionando los codos.",
+   "Empujá hasta subir."
+  ],
+  "tip": "Inclinado trabaja más pecho; vertical, más tríceps.",
+  "images": [
+   "ex/fondos-pecho-0.jpg",
+   "ex/fondos-pecho-1.jpg"
+  ]
+ },
+ {
+  "id": "dominadas",
+  "name": "Dominadas",
+  "pattern": "jalon",
+  "equipment": "Peso corporal",
+  "type": "compuesto",
+  "primary": [
+   "Dorsales"
+  ],
+  "secondary": [
+   "Bíceps",
+   "Espalda media"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Colgate de la barra con agarre prono, un poco más ancho que los hombros.",
+   "Tirá llevando el pecho hacia la barra hasta pasar el mentón.",
+   "Bajá controlado hasta estirar los brazos."
+  ],
+  "tip": "Si todavía no salen, usá banda elástica o la máquina asistida.",
+  "images": [
+   "ex/dominadas-0.jpg",
+   "ex/dominadas-1.jpg"
+  ]
+ },
+ {
+  "id": "dominadas-supinas",
+  "name": "Dominadas supinas (chin-up)",
+  "pattern": "jalon",
+  "equipment": "Peso corporal",
+  "type": "compuesto",
+  "primary": [
+   "Dorsales"
+  ],
+  "secondary": [
+   "Bíceps",
+   "Antebrazos",
+   "Espalda media"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Colgate con las palmas hacia vos, manos al ancho de hombros.",
+   "Subí hasta pasar el mentón.",
+   "Bajá controlado."
+  ],
+  "tip": "Involucra más el bíceps que la dominada prona.",
+  "images": [
+   "ex/dominadas-supinas-0.jpg",
+   "ex/dominadas-supinas-1.jpg"
+  ]
+ },
+ {
+  "id": "jalon-pecho",
+  "name": "Jalón al pecho",
+  "pattern": "jalon",
+  "equipment": "Polea",
+  "type": "compuesto",
+  "primary": [
+   "Dorsales"
+  ],
+  "secondary": [
+   "Bíceps",
+   "Espalda media",
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Sentate con los muslos trabados y agarrá la barra ancha.",
+   "Tirá la barra hacia la parte alta del pecho bajando los codos.",
+   "Subí despacio estirando los brazos."
+  ],
+  "tip": "Pensá en \"meter los codos en los bolsillos\", no en tirar con las manos.",
+  "images": [
+   "ex/jalon-pecho-0.jpg",
+   "ex/jalon-pecho-1.jpg"
+  ]
+ },
+ {
+  "id": "jalon-cerrado",
+  "name": "Jalón con agarre cerrado (triángulo)",
+  "pattern": "jalon",
+  "equipment": "Polea",
+  "type": "compuesto",
+  "primary": [
+   "Dorsales"
+  ],
+  "secondary": [
+   "Bíceps",
+   "Espalda media",
+   "Hombros"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Colocá el agarre en V y sentate trabando los muslos.",
+   "Tirá hacia el pecho con el torso levemente inclinado atrás.",
+   "Volvé estirando los brazos."
+  ],
+  "tip": "Buen complemento del jalón abierto.",
+  "images": [
+   "ex/jalon-cerrado-0.jpg",
+   "ex/jalon-cerrado-1.jpg"
+  ]
+ },
+ {
+  "id": "jalon-supino",
+  "name": "Jalón con agarre supino",
+  "pattern": "jalon",
+  "equipment": "Polea",
+  "type": "compuesto",
+  "primary": [
+   "Dorsales"
+  ],
+  "secondary": [
+   "Bíceps",
+   "Espalda media",
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Agarrá la barra con las palmas hacia vos, al ancho de hombros.",
+   "Tirá hacia el pecho.",
+   "Volvé despacio."
+  ],
+  "tip": "Parecido a la dominada supina, con el peso que elijas.",
+  "images": [
+   "ex/jalon-supino-0.jpg",
+   "ex/jalon-supino-1.jpg"
+  ]
+ },
+ {
+  "id": "pullover-polea",
+  "name": "Pullover en polea (brazos rectos)",
+  "pattern": "pullover",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Dorsales"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Parate frente a la polea alta y agarrá la barra con los brazos casi rectos.",
+   "Llevá la barra hasta los muslos en arco.",
+   "Volvé controlado."
+  ],
+  "tip": "Aísla el dorsal sin que trabaje tanto el bíceps.",
+  "images": [
+   "ex/pullover-polea-0.jpg",
+   "ex/pullover-polea-1.jpg"
+  ]
+ },
+ {
+  "id": "pullover-mancuerna",
+  "name": "Pullover con mancuerna",
+  "pattern": "pullover",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Pecho"
+  ],
+  "secondary": [
+   "Dorsales",
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Acostate en el banco con una mancuerna sobre el pecho, brazos casi rectos.",
+   "Llevala hacia atrás de la cabeza en arco.",
+   "Volvé arriba del pecho."
+  ],
+  "tip": "Bajá solo hasta donde el hombro esté cómodo.",
+  "images": [
+   "ex/pullover-mancuerna-0.jpg",
+   "ex/pullover-mancuerna-1.jpg"
+  ]
+ },
+ {
+  "id": "remo-barra",
+  "name": "Remo con barra",
+  "pattern": "remo",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Espalda media"
+  ],
+  "secondary": [
+   "Bíceps",
+   "Dorsales",
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Inclinate con la espalda recta y las rodillas levemente flexionadas.",
+   "Tirá la barra hacia el abdomen juntando los omóplatos.",
+   "Bajá controlado."
+  ],
+  "tip": "Mantené la espalda neutra; si se redondea, bajá el peso.",
+  "images": [
+   "ex/remo-barra-0.jpg",
+   "ex/remo-barra-1.jpg"
+  ]
+ },
+ {
+  "id": "remo-mancuerna",
+  "name": "Remo con mancuerna a una mano",
+  "pattern": "remo",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Espalda media"
+  ],
+  "secondary": [
+   "Bíceps",
+   "Dorsales",
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Apoyá una rodilla y una mano en el banco, espalda recta.",
+   "Tirá la mancuerna hacia la cadera.",
+   "Bajá estirando el brazo."
+  ],
+  "tip": "Tirá con el codo hacia la cadera, no hacia el hombro.",
+  "images": [
+   "ex/remo-mancuerna-0.jpg",
+   "ex/remo-mancuerna-1.jpg"
+  ]
+ },
+ {
+  "id": "remo-polea",
+  "name": "Remo sentado en polea",
+  "pattern": "remo",
+  "equipment": "Polea",
+  "type": "compuesto",
+  "primary": [
+   "Espalda media"
+  ],
+  "secondary": [
+   "Bíceps",
+   "Dorsales",
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Sentate con los pies apoyados y las rodillas levemente flexionadas.",
+   "Tirá el agarre hacia el abdomen sacando pecho.",
+   "Volvé estirando los brazos sin encorvarte."
+  ],
+  "tip": "No balancees el torso para mover más peso.",
+  "images": [
+   "ex/remo-polea-0.jpg",
+   "ex/remo-polea-1.jpg"
+  ]
+ },
+ {
+  "id": "remo-t",
+  "name": "Remo en T",
+  "pattern": "remo",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Espalda media"
+  ],
+  "secondary": [
+   "Bíceps",
+   "Dorsales"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Parate sobre la barra con el torso inclinado y la espalda recta.",
+   "Tirá el agarre hacia el pecho.",
+   "Bajá controlado."
+  ],
+  "tip": "Permite cargar mucho peso de forma estable.",
+  "images": [
+   "ex/remo-t-0.jpg",
+   "ex/remo-t-1.jpg"
+  ]
+ },
+ {
+  "id": "remo-maquina",
+  "name": "Remo en máquina",
+  "pattern": "remo",
+  "equipment": "Máquina",
+  "type": "compuesto",
+  "primary": [
+   "Espalda media"
+  ],
+  "secondary": [
+   "Dorsales"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Apoyá el pecho en la almohadilla y agarrá las manijas.",
+   "Tirá llevando los codos hacia atrás.",
+   "Volvé despacio."
+  ],
+  "tip": "El apoyo de pecho protege la zona lumbar.",
+  "images": [
+   "ex/remo-maquina-0.jpg",
+   "ex/remo-maquina-1.jpg"
+  ]
+ },
+ {
+  "id": "remo-pecho-apoyado",
+  "name": "Remo con mancuernas en banco inclinado",
+  "pattern": "remo",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Espalda media"
+  ],
+  "secondary": [
+   "Bíceps",
+   "Antebrazos",
+   "Dorsales",
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Acostate boca abajo en un banco inclinado con una mancuerna en cada mano.",
+   "Tirá hacia atrás juntando los omóplatos.",
+   "Bajá estirando los brazos."
+  ],
+  "tip": "Excelente si te molesta la espalda baja.",
+  "images": [
+   "ex/remo-pecho-apoyado-0.jpg",
+   "ex/remo-pecho-apoyado-1.jpg"
+  ]
+ },
+ {
+  "id": "peso-muerto",
+  "name": "Peso muerto",
+  "pattern": "bisagra",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Zona lumbar"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Antebrazos",
+   "Glúteos",
+   "Isquiotibiales",
+   "Dorsales",
+   "Espalda media",
+   "Cuádriceps",
+   "Trapecios"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Pies al ancho de cadera, barra sobre la mitad del pie.",
+   "Agarrá la barra, espalda recta, y levantá empujando el piso con las piernas.",
+   "Extendé la cadera arriba y bajá con la barra pegada al cuerpo."
+  ],
+  "tip": "La espalda nunca se redondea. Ante la duda, menos peso y más técnica.",
+  "images": [
+   "ex/peso-muerto-0.jpg",
+   "ex/peso-muerto-1.jpg"
+  ]
+ },
+ {
+  "id": "hiperextensiones",
+  "name": "Hiperextensiones (lumbares)",
+  "pattern": "bisagra",
+  "equipment": "Banco",
+  "type": "aislamiento",
+  "primary": [
+   "Zona lumbar"
+  ],
+  "secondary": [
+   "Glúteos",
+   "Isquiotibiales"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Apoyá la cadera en el banco de hiperextensiones y trabá los pies.",
+   "Bajá el torso flexionando la cadera.",
+   "Subí hasta alinear el cuerpo, sin pasarte hacia atrás."
+  ],
+  "tip": "Podés sostener un disco contra el pecho para sumar carga.",
+  "images": [
+   "ex/hiperextensiones-0.jpg",
+   "ex/hiperextensiones-1.jpg"
+  ]
+ },
+ {
+  "id": "press-militar",
+  "name": "Press militar con barra",
+  "pattern": "press-hombro",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "De pie, barra apoyada en la parte alta del pecho.",
+   "Empujá hacia arriba pasando la cara hasta estirar los brazos.",
+   "Bajá controlado."
+  ],
+  "tip": "Apretá glúteos y abdomen para no arquear la espalda.",
+  "images": [
+   "ex/press-militar-0.jpg",
+   "ex/press-militar-1.jpg"
+  ]
+ },
+ {
+  "id": "press-hombro-mancuernas",
+  "name": "Press de hombros con mancuernas",
+  "pattern": "press-hombro",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [
+   "Tríceps"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Sentate con respaldo, mancuernas a la altura de las orejas.",
+   "Empujá hacia arriba.",
+   "Bajá hasta la altura de las orejas."
+  ],
+  "tip": "Sentado y con respaldo es más fácil cuidar la espalda.",
+  "images": [
+   "ex/press-hombro-mancuernas-0.jpg",
+   "ex/press-hombro-mancuernas-1.jpg"
+  ]
+ },
+ {
+  "id": "press-arnold",
+  "name": "Press Arnold",
+  "pattern": "press-hombro",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [
+   "Tríceps"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Empezá con las mancuernas frente a la cara y las palmas hacia vos.",
+   "Rotá las palmas hacia adelante mientras empujás arriba.",
+   "Volvé rotando al inicio."
+  ],
+  "tip": "Agrega trabajo del hombro anterior.",
+  "images": [
+   "ex/press-arnold-0.jpg",
+   "ex/press-arnold-1.jpg"
+  ]
+ },
+ {
+  "id": "press-hombro-maquina",
+  "name": "Press de hombros en máquina",
+  "pattern": "press-hombro",
+  "equipment": "Máquina",
+  "type": "compuesto",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Regulá el asiento para que las manijas queden a la altura de los hombros.",
+   "Empujá hacia arriba.",
+   "Bajá despacio."
+  ],
+  "tip": "Opción estable para llegar cerca del fallo.",
+  "images": [
+   "ex/press-hombro-maquina-0.jpg",
+   "ex/press-hombro-maquina-1.jpg"
+  ]
+ },
+ {
+  "id": "press-hombro-smith",
+  "name": "Press de hombros en Smith",
+  "pattern": "press-hombro",
+  "equipment": "Máquina Smith",
+  "type": "compuesto",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Sentate en un banco con respaldo debajo de la barra.",
+   "Bajá la barra frente a la cara hasta el mentón.",
+   "Empujá hacia arriba."
+  ],
+  "tip": "Mantené la barra adelante de la cabeza, no detrás de la nuca.",
+  "images": [
+   "ex/press-hombro-smith-0.jpg",
+   "ex/press-hombro-smith-1.jpg"
+  ]
+ },
+ {
+  "id": "vuelos-laterales",
+  "name": "Elevaciones laterales con mancuernas",
+  "pattern": "lateral",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "De pie, mancuernas a los costados, codos apenas flexionados.",
+   "Subí los brazos hacia los costados hasta la altura de los hombros.",
+   "Bajá despacio."
+  ],
+  "tip": "Poco peso y sin balanceo: es un músculo chico.",
+  "images": [
+   "ex/vuelos-laterales-0.jpg",
+   "ex/vuelos-laterales-1.jpg"
+  ]
+ },
+ {
+  "id": "vuelos-laterales-polea",
+  "name": "Elevación lateral en polea",
+  "pattern": "lateral",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [
+   "Espalda media",
+   "Trapecios"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Polea baja al costado, agarrá con la mano contraria.",
+   "Subí el brazo hacia el costado hasta la altura del hombro.",
+   "Bajá controlado."
+  ],
+  "tip": "La polea mantiene tensión también abajo del recorrido.",
+  "images": [
+   "ex/vuelos-laterales-polea-0.jpg",
+   "ex/vuelos-laterales-polea-1.jpg"
+  ]
+ },
+ {
+  "id": "remo-al-menton",
+  "name": "Remo al mentón",
+  "pattern": "lateral",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [
+   "Trapecios"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Agarrá la barra al ancho de hombros.",
+   "Subila pegada al cuerpo llevando los codos arriba, hasta el pecho.",
+   "Bajá controlado."
+  ],
+  "tip": "No subas más allá del pecho si te molestan los hombros.",
+  "images": [
+   "ex/remo-al-menton-0.jpg",
+   "ex/remo-al-menton-1.jpg"
+  ]
+ },
+ {
+  "id": "elevacion-frontal",
+  "name": "Elevaciones frontales",
+  "pattern": "frontal",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "De pie con las mancuernas delante de los muslos.",
+   "Subí un brazo (o ambos) al frente hasta la altura de los hombros.",
+   "Bajá despacio."
+  ],
+  "tip": "Si ya hacés mucho press, este ejercicio suele sobrar.",
+  "images": [
+   "ex/elevacion-frontal-0.jpg",
+   "ex/elevacion-frontal-1.jpg"
+  ]
+ },
+ {
+  "id": "pajaros",
+  "name": "Pájaros (deltoides posterior)",
+  "pattern": "posterior",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [],
+  "level": "intermediate",
+  "steps": [
+   "Sentado en el borde del banco, inclinate con el pecho sobre los muslos.",
+   "Abrí los brazos hacia los costados con codos apenas flexionados.",
+   "Bajá controlado."
+  ],
+  "tip": "Clave para hombros sanos y buena postura.",
+  "images": [
+   "ex/pajaros-0.jpg",
+   "ex/pajaros-1.jpg"
+  ]
+ },
+ {
+  "id": "face-pull",
+  "name": "Face pull",
+  "pattern": "posterior",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [
+   "Espalda media"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Polea alta con soga, a la altura de la cara.",
+   "Tirá la soga hacia la frente separando las manos.",
+   "Volvé despacio."
+  ],
+  "tip": "Muy recomendado para la salud del hombro.",
+  "images": [
+   "ex/face-pull-0.jpg",
+   "ex/face-pull-1.jpg"
+  ]
+ },
+ {
+  "id": "pec-deck-inverso",
+  "name": "Aperturas inversas en máquina",
+  "pattern": "posterior",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Hombros"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Sentate mirando la máquina, agarrá las manijas con los brazos al frente.",
+   "Abrí los brazos hacia atrás.",
+   "Volvé despacio."
+  ],
+  "tip": "Fácil de hacer con buena técnica.",
+  "images": [
+   "ex/pec-deck-inverso-0.jpg",
+   "ex/pec-deck-inverso-1.jpg"
+  ]
+ },
+ {
+  "id": "encogimientos",
+  "name": "Encogimientos de hombros",
+  "pattern": "encogimiento",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Trapecios"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "De pie con una mancuerna en cada mano.",
+   "Subí los hombros hacia las orejas.",
+   "Mantené un segundo y bajá."
+  ],
+  "tip": "No rotes los hombros: solo arriba y abajo.",
+  "images": [
+   "ex/encogimientos-0.jpg",
+   "ex/encogimientos-1.jpg"
+  ]
+ },
+ {
+  "id": "encogimientos-polea",
+  "name": "Encogimientos en polea",
+  "pattern": "encogimiento",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Trapecios"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Agarrá una barra en la polea baja, de pie y con los brazos estirados.",
+   "Subí los hombros hacia las orejas.",
+   "Bajá controlado."
+  ],
+  "tip": "La polea mantiene la tensión durante todo el recorrido.",
+  "images": [
+   "ex/encogimientos-polea-0.jpg",
+   "ex/encogimientos-polea-1.jpg"
+  ]
+ },
+ {
+  "id": "encogimientos-barra",
+  "name": "Encogimientos con barra",
+  "pattern": "encogimiento",
+  "equipment": "Barra",
+  "type": "aislamiento",
+  "primary": [
+   "Trapecios"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "De pie con la barra delante de los muslos.",
+   "Subí los hombros hacia las orejas.",
+   "Bajá controlado."
+  ],
+  "tip": "Podés usar straps si el agarre falla antes que el trapecio.",
+  "images": [
+   "ex/encogimientos-barra-0.jpg",
+   "ex/encogimientos-barra-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-barra",
+  "name": "Curl de bíceps con barra",
+  "pattern": "curl",
+  "equipment": "Barra",
+  "type": "aislamiento",
+  "primary": [
+   "Bíceps"
+  ],
+  "secondary": [
+   "Antebrazos"
+  ],
+  "level": "beginner",
+  "steps": [
+   "De pie, barra con agarre supino al ancho de hombros.",
+   "Flexioná los codos subiendo la barra sin mover los codos de lugar.",
+   "Bajá controlado."
+  ],
+  "tip": "Si tenés que balancear el cuerpo, el peso es demasiado.",
+  "images": [
+   "ex/curl-barra-0.jpg",
+   "ex/curl-barra-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-z",
+  "name": "Curl con barra Z",
+  "pattern": "curl",
+  "equipment": "Barra Z",
+  "type": "aislamiento",
+  "primary": [
+   "Bíceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Agarrá la barra Z en la parte angulada.",
+   "Subí flexionando los codos.",
+   "Bajá despacio."
+  ],
+  "tip": "Más cómoda para las muñecas que la barra recta.",
+  "images": [
+   "ex/curl-z-0.jpg",
+   "ex/curl-z-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-mancuernas",
+  "name": "Curl con mancuernas",
+  "pattern": "curl",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Bíceps"
+  ],
+  "secondary": [
+   "Antebrazos"
+  ],
+  "level": "beginner",
+  "steps": [
+   "De pie con las mancuernas a los costados, palmas hacia adelante.",
+   "Subí flexionando los codos.",
+   "Bajá controlado."
+  ],
+  "tip": "Podés alternar brazos para concentrarte en cada uno.",
+  "images": [
+   "ex/curl-mancuernas-0.jpg",
+   "ex/curl-mancuernas-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-martillo",
+  "name": "Curl martillo",
+  "pattern": "curl",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Bíceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Mancuernas a los costados con las palmas mirándose.",
+   "Subí sin rotar las muñecas.",
+   "Bajá despacio."
+  ],
+  "tip": "Trabaja también el braquial y el antebrazo.",
+  "images": [
+   "ex/curl-martillo-0.jpg",
+   "ex/curl-martillo-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-inclinado",
+  "name": "Curl inclinado con mancuernas",
+  "pattern": "curl",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Bíceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Sentate en un banco inclinado con los brazos colgando.",
+   "Subí las mancuernas sin adelantar los codos.",
+   "Bajá hasta estirar."
+  ],
+  "tip": "Estira mucho el bíceps: usá menos peso que de pie.",
+  "images": [
+   "ex/curl-inclinado-0.jpg",
+   "ex/curl-inclinado-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-predicador",
+  "name": "Curl en banco Scott (predicador)",
+  "pattern": "curl",
+  "equipment": "Barra",
+  "type": "aislamiento",
+  "primary": [
+   "Bíceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Apoyá la parte de atrás de los brazos en el banco Scott.",
+   "Subí la barra flexionando los codos.",
+   "Bajá controlado sin trabar el codo abajo."
+  ],
+  "tip": "Evita el balanceo y aísla el bíceps.",
+  "images": [
+   "ex/curl-predicador-0.jpg",
+   "ex/curl-predicador-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-polea",
+  "name": "Curl de bíceps en polea",
+  "pattern": "curl",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Bíceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Polea baja con barra, de pie frente a la máquina.",
+   "Subí flexionando los codos.",
+   "Bajá despacio."
+  ],
+  "tip": "Tensión constante durante todo el movimiento.",
+  "images": [
+   "ex/curl-polea-0.jpg",
+   "ex/curl-polea-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-concentrado",
+  "name": "Curl concentrado",
+  "pattern": "curl",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Bíceps"
+  ],
+  "secondary": [
+   "Antebrazos"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Sentado, apoyá el codo en la cara interna del muslo.",
+   "Subí la mancuerna hacia el hombro.",
+   "Bajá controlado."
+  ],
+  "tip": "Ideal para terminar la rutina de bíceps.",
+  "images": [
+   "ex/curl-concentrado-0.jpg",
+   "ex/curl-concentrado-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-maquina",
+  "name": "Curl de bíceps en máquina",
+  "pattern": "curl",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Bíceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Regulá el asiento y apoyá los brazos en la almohadilla.",
+   "Flexioná los codos.",
+   "Volvé despacio."
+  ],
+  "tip": "Buena alternativa cuando la sala está llena.",
+  "images": [
+   "ex/curl-maquina-0.jpg",
+   "ex/curl-maquina-1.jpg"
+  ]
+ },
+ {
+  "id": "triceps-polea",
+  "name": "Extensión de tríceps en polea (barra)",
+  "pattern": "triceps-polea",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Polea alta con barra, codos pegados al cuerpo.",
+   "Empujá hacia abajo hasta estirar los brazos.",
+   "Volvé hasta 90° sin despegar los codos."
+  ],
+  "tip": "Los codos quietos: solo se mueve el antebrazo.",
+  "images": [
+   "ex/triceps-polea-0.jpg",
+   "ex/triceps-polea-1.jpg"
+  ]
+ },
+ {
+  "id": "triceps-soga",
+  "name": "Extensión de tríceps en polea con soga",
+  "pattern": "triceps-polea",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Polea alta con soga, codos pegados.",
+   "Empujá hacia abajo y separá las puntas de la soga al final.",
+   "Volvé controlado."
+  ],
+  "tip": "Abrir la soga abajo mejora la contracción.",
+  "images": [
+   "ex/triceps-soga-0.jpg",
+   "ex/triceps-soga-1.jpg"
+  ]
+ },
+ {
+  "id": "triceps-sobre-cabeza-polea",
+  "name": "Extensión de tríceps sobre la cabeza en polea",
+  "pattern": "triceps-sobre-cabeza",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "De espaldas a la polea, soga detrás de la cabeza.",
+   "Estirá los brazos hacia adelante y arriba.",
+   "Volvé despacio."
+  ],
+  "tip": "Estira la cabeza larga del tríceps, que crece mucho con este ejercicio.",
+  "images": [
+   "ex/triceps-sobre-cabeza-polea-0.jpg",
+   "ex/triceps-sobre-cabeza-polea-1.jpg"
+  ]
+ },
+ {
+  "id": "triceps-mancuerna-cabeza",
+  "name": "Extensión de tríceps con mancuerna sobre la cabeza",
+  "pattern": "triceps-sobre-cabeza",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Sostené una mancuerna con ambas manos arriba de la cabeza.",
+   "Bajala detrás de la cabeza flexionando los codos.",
+   "Subí estirando los brazos."
+  ],
+  "tip": "Mantené los codos apuntando hacia adelante.",
+  "images": [
+   "ex/triceps-mancuerna-cabeza-0.jpg",
+   "ex/triceps-mancuerna-cabeza-1.jpg"
+  ]
+ },
+ {
+  "id": "press-frances",
+  "name": "Press francés (rompecráneos)",
+  "pattern": "triceps-acostado",
+  "equipment": "Barra Z",
+  "type": "aislamiento",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [
+   "Antebrazos"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Acostate con la barra Z arriba del pecho, brazos estirados.",
+   "Bajá la barra hacia la frente flexionando solo los codos.",
+   "Estirá los brazos."
+  ],
+  "tip": "Llevar la barra un poco detrás de la cabeza cuida los codos.",
+  "images": [
+   "ex/press-frances-0.jpg",
+   "ex/press-frances-1.jpg"
+  ]
+ },
+ {
+  "id": "triceps-mancuernas-acostado",
+  "name": "Extensión de tríceps acostado con mancuernas",
+  "pattern": "triceps-acostado",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [
+   "Pecho",
+   "Hombros"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Acostate con las mancuernas arriba del pecho, palmas enfrentadas.",
+   "Bajalas a los costados de la cabeza.",
+   "Estirá los brazos."
+  ],
+  "tip": "Más amigable para los codos que la barra.",
+  "images": [
+   "ex/triceps-mancuernas-acostado-0.jpg",
+   "ex/triceps-mancuernas-acostado-1.jpg"
+  ]
+ },
+ {
+  "id": "press-cerrado",
+  "name": "Press de banca agarre cerrado",
+  "pattern": "triceps-press",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [
+   "Pecho",
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Acostate y agarrá la barra al ancho de hombros.",
+   "Bajala a la parte baja del pecho con los codos pegados.",
+   "Empujá hacia arriba."
+  ],
+  "tip": "Permite cargar mucho peso para el tríceps.",
+  "images": [
+   "ex/press-cerrado-0.jpg",
+   "ex/press-cerrado-1.jpg"
+  ]
+ },
+ {
+  "id": "fondos-banco",
+  "name": "Fondos en banco",
+  "pattern": "triceps-press",
+  "equipment": "Peso corporal",
+  "type": "compuesto",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [
+   "Pecho",
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Apoyá las manos en un banco detrás tuyo, piernas adelante.",
+   "Bajá flexionando los codos hasta 90°.",
+   "Empujá para subir."
+  ],
+  "tip": "No bajes de más: puede forzar el hombro.",
+  "images": [
+   "ex/fondos-banco-0.jpg",
+   "ex/fondos-banco-1.jpg"
+  ]
+ },
+ {
+  "id": "fondos-triceps",
+  "name": "Fondos en paralelas (tríceps)",
+  "pattern": "triceps-press",
+  "equipment": "Peso corporal",
+  "type": "compuesto",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [
+   "Pecho",
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Sostenete en las paralelas con el cuerpo vertical.",
+   "Bajá flexionando los codos.",
+   "Empujá hasta estirar los brazos."
+  ],
+  "tip": "Torso vertical para que trabaje más el tríceps.",
+  "images": [
+   "ex/fondos-triceps-0.jpg",
+   "ex/fondos-triceps-1.jpg"
+  ]
+ },
+ {
+  "id": "patada-triceps",
+  "name": "Patada de tríceps",
+  "pattern": "triceps-polea",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Inclinate con el brazo pegado al cuerpo y el codo a 90°.",
+   "Estirá el brazo hacia atrás.",
+   "Volvé a 90°."
+  ],
+  "tip": "El brazo queda quieto, paralelo al piso.",
+  "images": [
+   "ex/patada-triceps-0.jpg",
+   "ex/patada-triceps-1.jpg"
+  ]
+ },
+ {
+  "id": "triceps-maquina",
+  "name": "Extensión de tríceps en máquina",
+  "pattern": "triceps-polea",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Tríceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Regulá el asiento y apoyá los brazos.",
+   "Estirá los codos empujando.",
+   "Volvé despacio."
+  ],
+  "tip": "Estable y fácil de controlar.",
+  "images": [
+   "ex/triceps-maquina-0.jpg",
+   "ex/triceps-maquina-1.jpg"
+  ]
+ },
+ {
+  "id": "sentadilla",
+  "name": "Sentadilla con barra",
+  "pattern": "sentadilla",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Glúteos",
+   "Isquiotibiales",
+   "Zona lumbar"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Barra apoyada en la parte alta de la espalda, pies al ancho de hombros.",
+   "Bajá llevando la cadera atrás y abajo, rodillas en la línea de los pies.",
+   "Subí empujando el piso."
+  ],
+  "tip": "Bajá hasta donde puedas mantener la espalda neutra.",
+  "images": [
+   "ex/sentadilla-0.jpg",
+   "ex/sentadilla-1.jpg"
+  ]
+ },
+ {
+  "id": "sentadilla-frontal",
+  "name": "Sentadilla frontal",
+  "pattern": "sentadilla",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Glúteos",
+   "Isquiotibiales"
+  ],
+  "level": "expert",
+  "steps": [
+   "Barra apoyada adelante, sobre los hombros, codos altos.",
+   "Bajá con el torso erguido.",
+   "Subí empujando el piso."
+  ],
+  "tip": "Carga más los cuádriceps y menos la espalda baja.",
+  "images": [
+   "ex/sentadilla-frontal-0.jpg",
+   "ex/sentadilla-frontal-1.jpg"
+  ]
+ },
+ {
+  "id": "sentadilla-smith",
+  "name": "Sentadilla en máquina Smith",
+  "pattern": "sentadilla",
+  "equipment": "Máquina Smith",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Glúteos",
+   "Isquiotibiales",
+   "Zona lumbar"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Barra en la espalda, pies un poco adelantados.",
+   "Bajá controlado.",
+   "Subí empujando."
+  ],
+  "tip": "Más estable: buena para aprender o entrenar solo.",
+  "images": [
+   "ex/sentadilla-smith-0.jpg",
+   "ex/sentadilla-smith-1.jpg"
+  ]
+ },
+ {
+  "id": "sentadilla-goblet",
+  "name": "Sentadilla goblet con mancuerna",
+  "pattern": "sentadilla",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Glúteos",
+   "Isquiotibiales",
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Sostené una mancuerna contra el pecho.",
+   "Bajá en sentadilla con el torso erguido.",
+   "Subí empujando el piso."
+  ],
+  "tip": "Excelente para aprender la técnica de sentadilla.",
+  "images": [
+   "ex/sentadilla-goblet-0.jpg",
+   "ex/sentadilla-goblet-1.jpg"
+  ]
+ },
+ {
+  "id": "hack",
+  "name": "Sentadilla hack (máquina)",
+  "pattern": "sentadilla",
+  "equipment": "Máquina",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Glúteos",
+   "Isquiotibiales"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Apoyá la espalda en el respaldo y los hombros bajo las almohadillas.",
+   "Bajá flexionando las rodillas.",
+   "Empujá para subir."
+  ],
+  "tip": "Cuádriceps a full sin cargar la columna como la barra.",
+  "images": [
+   "ex/hack-0.jpg",
+   "ex/hack-1.jpg"
+  ]
+ },
+ {
+  "id": "prensa",
+  "name": "Prensa de piernas",
+  "pattern": "prensa",
+  "equipment": "Máquina",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Glúteos",
+   "Isquiotibiales"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Sentate con la espalda apoyada y los pies al ancho de hombros en la plataforma.",
+   "Destrabá y bajá flexionando las rodillas hacia el pecho.",
+   "Empujá sin trabar las rodillas."
+  ],
+  "tip": "No despegues la cola del asiento al bajar.",
+  "images": [
+   "ex/prensa-0.jpg",
+   "ex/prensa-1.jpg"
+  ]
+ },
+ {
+  "id": "zancadas",
+  "name": "Estocadas con mancuernas",
+  "pattern": "zancada",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Glúteos",
+   "Isquiotibiales"
+  ],
+  "level": "beginner",
+  "steps": [
+   "De pie con una mancuerna en cada mano.",
+   "Da un paso largo adelante y bajá hasta que la rodilla de atrás casi toque el piso.",
+   "Empujá con la pierna de adelante para volver."
+  ],
+  "tip": "Paso largo = más glúteo; paso corto = más cuádriceps.",
+  "images": [
+   "ex/zancadas-0.jpg",
+   "ex/zancadas-1.jpg"
+  ]
+ },
+ {
+  "id": "bulgara",
+  "name": "Sentadilla búlgara",
+  "pattern": "zancada",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Glúteos",
+   "Isquiotibiales"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Apoyá el empeine de atrás en un banco.",
+   "Bajá con la pierna de adelante.",
+   "Subí empujando con el talón."
+  ],
+  "tip": "Muy efectiva con poco peso: ideal si la sala está llena.",
+  "images": [
+   "ex/bulgara-0.jpg",
+   "ex/bulgara-1.jpg"
+  ]
+ },
+ {
+  "id": "estocadas-barra",
+  "name": "Estocadas con barra",
+  "pattern": "zancada",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Glúteos",
+   "Isquiotibiales"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Barra en la espalda.",
+   "Da un paso adelante y bajá.",
+   "Volvé a la posición inicial."
+  ],
+  "tip": "Requiere equilibrio: empezá liviano.",
+  "images": [
+   "ex/estocadas-barra-0.jpg",
+   "ex/estocadas-barra-1.jpg"
+  ]
+ },
+ {
+  "id": "step-up",
+  "name": "Subidas al cajón (step-up)",
+  "pattern": "zancada",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Glúteos",
+   "Isquiotibiales"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Parate frente a un banco o cajón con mancuernas.",
+   "Subí apoyando todo el pie de adelante.",
+   "Bajá controlado."
+  ],
+  "tip": "No te impulses con la pierna de abajo.",
+  "images": [
+   "ex/step-up-0.jpg",
+   "ex/step-up-1.jpg"
+  ]
+ },
+ {
+  "id": "extension-cuadriceps",
+  "name": "Extensión de cuádriceps (sillón)",
+  "pattern": "extension-cuad",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Sentate con la almohadilla sobre los tobillos.",
+   "Estirá las piernas.",
+   "Bajá despacio."
+  ],
+  "tip": "Aguantá un segundo arriba para mejorar la contracción.",
+  "images": [
+   "ex/extension-cuadriceps-0.jpg",
+   "ex/extension-cuadriceps-1.jpg"
+  ]
+ },
+ {
+  "id": "peso-muerto-rumano",
+  "name": "Peso muerto rumano",
+  "pattern": "bisagra",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Isquiotibiales"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Glúteos",
+   "Zona lumbar"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "De pie con la barra frente a los muslos, rodillas apenas flexionadas.",
+   "Llevá la cadera atrás bajando la barra pegada a las piernas.",
+   "Volvé extendiendo la cadera."
+  ],
+  "tip": "Bajá hasta sentir estiramiento en los isquios, no hasta el piso.",
+  "images": [
+   "ex/peso-muerto-rumano-0.jpg",
+   "ex/peso-muerto-rumano-1.jpg"
+  ]
+ },
+ {
+  "id": "peso-muerto-rumano-mancuernas",
+  "name": "Peso muerto rumano con mancuernas",
+  "pattern": "bisagra",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Isquiotibiales"
+  ],
+  "secondary": [
+   "Glúteos",
+   "Zona lumbar"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Mancuernas frente a los muslos.",
+   "Llevá la cadera atrás con la espalda recta.",
+   "Volvé a subir."
+  ],
+  "tip": "Misma técnica que con barra, más fácil de controlar.",
+  "images": [
+   "ex/peso-muerto-rumano-mancuernas-0.jpg",
+   "ex/peso-muerto-rumano-mancuernas-1.jpg"
+  ]
+ },
+ {
+  "id": "peso-muerto-sumo",
+  "name": "Peso muerto sumo",
+  "pattern": "bisagra",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Isquiotibiales"
+  ],
+  "secondary": [
+   "Aductores",
+   "Antebrazos",
+   "Glúteos",
+   "Zona lumbar",
+   "Espalda media",
+   "Cuádriceps",
+   "Trapecios"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Pies bien abiertos, puntas hacia afuera, manos por dentro de las piernas.",
+   "Levantá con la espalda recta empujando el piso.",
+   "Bajá controlado."
+  ],
+  "tip": "Carga más aductores y menos espalda baja.",
+  "images": [
+   "ex/peso-muerto-sumo-0.jpg",
+   "ex/peso-muerto-sumo-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-femoral-acostado",
+  "name": "Curl femoral acostado",
+  "pattern": "curl-femoral",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Isquiotibiales"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Acostate boca abajo con la almohadilla sobre los tobillos.",
+   "Flexioná las rodillas llevando los talones a la cola.",
+   "Bajá despacio."
+  ],
+  "tip": "No levantes la cadera del banco.",
+  "images": [
+   "ex/curl-femoral-acostado-0.jpg",
+   "ex/curl-femoral-acostado-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-femoral-sentado",
+  "name": "Curl femoral sentado",
+  "pattern": "curl-femoral",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Isquiotibiales"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Sentate con la almohadilla detrás de los tobillos y trabá los muslos.",
+   "Flexioná las rodillas hacia abajo.",
+   "Volvé despacio."
+  ],
+  "tip": "Según estudios recientes, el sentado logra algo más de crecimiento que el acostado.",
+  "images": [
+   "ex/curl-femoral-sentado-0.jpg",
+   "ex/curl-femoral-sentado-1.jpg"
+  ]
+ },
+ {
+  "id": "curl-femoral-pie",
+  "name": "Curl femoral de pie",
+  "pattern": "curl-femoral",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Isquiotibiales"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "De pie en la máquina, almohadilla detrás del tobillo.",
+   "Flexioná la rodilla.",
+   "Bajá controlado."
+  ],
+  "tip": "Trabaja una pierna a la vez.",
+  "images": [
+   "ex/curl-femoral-pie-0.jpg",
+   "ex/curl-femoral-pie-1.jpg"
+  ]
+ },
+ {
+  "id": "hip-thrust",
+  "name": "Hip thrust (empuje de cadera)",
+  "pattern": "hip-thrust",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Glúteos"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Isquiotibiales"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Espalda alta apoyada en un banco, barra sobre la cadera (con almohadilla).",
+   "Empujá la cadera arriba hasta alinear rodillas, cadera y hombros.",
+   "Bajá controlado."
+  ],
+  "tip": "Mentón hacia el pecho y apretá glúteos arriba.",
+  "images": [
+   "ex/hip-thrust-0.jpg",
+   "ex/hip-thrust-1.jpg"
+  ]
+ },
+ {
+  "id": "puente-gluteo",
+  "name": "Puente de glúteos",
+  "pattern": "hip-thrust",
+  "equipment": "Barra",
+  "type": "compuesto",
+  "primary": [
+   "Glúteos"
+  ],
+  "secondary": [
+   "Gemelos",
+   "Isquiotibiales"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Acostado en el piso con la barra sobre la cadera.",
+   "Subí la cadera apretando glúteos.",
+   "Bajá despacio."
+  ],
+  "tip": "Versión más simple del hip thrust.",
+  "images": [
+   "ex/puente-gluteo-0.jpg",
+   "ex/puente-gluteo-1.jpg"
+  ]
+ },
+ {
+  "id": "puente-una-pierna",
+  "name": "Puente de glúteo a una pierna",
+  "pattern": "hip-thrust",
+  "equipment": "Peso corporal",
+  "type": "aislamiento",
+  "primary": [
+   "Glúteos"
+  ],
+  "secondary": [
+   "Isquiotibiales"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Acostado boca arriba con una rodilla flexionada y la otra pierna estirada en el aire.",
+   "Subí la cadera empujando con el talón apoyado.",
+   "Bajá despacio."
+  ],
+  "tip": "Muy efectivo sin equipo; hacé las mismas reps de cada lado.",
+  "images": [
+   "ex/puente-una-pierna-0.jpg",
+   "ex/puente-una-pierna-1.jpg"
+  ]
+ },
+ {
+  "id": "pull-through",
+  "name": "Pull-through en polea",
+  "pattern": "hip-thrust",
+  "equipment": "Polea",
+  "type": "compuesto",
+  "primary": [
+   "Glúteos"
+  ],
+  "secondary": [
+   "Isquiotibiales",
+   "Zona lumbar"
+  ],
+  "level": "beginner",
+  "steps": [
+   "De espaldas a la polea baja, soga entre las piernas.",
+   "Llevá la cadera atrás con la espalda recta.",
+   "Extendé la cadera hacia adelante apretando glúteos."
+  ],
+  "tip": "Enseña a mover la cadera como en el peso muerto, con poca carga en la espalda.",
+  "images": [
+   "ex/pull-through-0.jpg",
+   "ex/pull-through-1.jpg"
+  ]
+ },
+ {
+  "id": "patada-gluteo-polea",
+  "name": "Patada de glúteo en polea",
+  "pattern": "hip-thrust",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Glúteos"
+  ],
+  "secondary": [
+   "Isquiotibiales"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Tobillera en la polea baja, de frente a la máquina.",
+   "Llevá la pierna hacia atrás con la rodilla casi estirada.",
+   "Volvé controlado."
+  ],
+  "tip": "No arquees la espalda baja.",
+  "images": [
+   "ex/patada-gluteo-polea-0.jpg",
+   "ex/patada-gluteo-polea-1.jpg"
+  ]
+ },
+ {
+  "id": "caminata-monstruo",
+  "name": "Caminata lateral con banda",
+  "pattern": "abductor",
+  "equipment": "Banda elástica",
+  "type": "aislamiento",
+  "primary": [
+   "Abductores"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Colocá una banda elástica alrededor de las piernas, arriba de las rodillas o en los tobillos.",
+   "Semiflexioná las rodillas y caminá de costado manteniendo la banda tensa.",
+   "Volvé hacia el otro lado."
+  ],
+  "tip": "Contá los pasos de cada lado como repeticiones.",
+  "images": [
+   "ex/caminata-monstruo-0.jpg",
+   "ex/caminata-monstruo-1.jpg"
+  ]
+ },
+ {
+  "id": "abductores",
+  "name": "Abductores en máquina",
+  "pattern": "abductor",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Abductores"
+  ],
+  "secondary": [
+   "Glúteos"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Sentate con las almohadillas por fuera de las rodillas.",
+   "Abrí las piernas.",
+   "Cerrá despacio."
+  ],
+  "tip": "Inclinarte un poco adelante trabaja más el glúteo medio.",
+  "images": [
+   "ex/abductores-0.jpg",
+   "ex/abductores-1.jpg"
+  ]
+ },
+ {
+  "id": "aductores-banda",
+  "name": "Aducción de cadera con banda",
+  "pattern": "aductor",
+  "equipment": "Banda elástica",
+  "type": "aislamiento",
+  "primary": [
+   "Aductores"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Atá una banda a algo fijo a la altura del tobillo y colocala en la pierna más cercana.",
+   "Llevá la pierna hacia adentro, cruzando por delante de la otra.",
+   "Volvé despacio."
+  ],
+  "tip": "También se puede hacer con la tobillera de la polea baja.",
+  "images": [
+   "ex/aductores-banda-0.jpg",
+   "ex/aductores-banda-1.jpg"
+  ]
+ },
+ {
+  "id": "sentadilla-sumo",
+  "name": "Sentadilla sumo con mancuerna",
+  "pattern": "aductor",
+  "equipment": "Mancuernas",
+  "type": "compuesto",
+  "primary": [
+   "Cuádriceps"
+  ],
+  "secondary": [
+   "Abdominales",
+   "Gemelos",
+   "Glúteos",
+   "Isquiotibiales"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Pies bien abiertos con las puntas hacia afuera, una mancuerna colgando entre las piernas.",
+   "Bajá manteniendo el torso erguido y las rodillas hacia afuera.",
+   "Subí apretando glúteos."
+  ],
+  "tip": "La postura abierta trabaja más los aductores.",
+  "images": [
+   "ex/sentadilla-sumo-0.jpg",
+   "ex/sentadilla-sumo-1.jpg"
+  ]
+ },
+ {
+  "id": "aductores",
+  "name": "Aductores en máquina",
+  "pattern": "aductor",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Aductores"
+  ],
+  "secondary": [
+   "Glúteos",
+   "Isquiotibiales"
+  ],
+  "level": "beginner",
+  "steps": [
+   "Sentate con las almohadillas por dentro de las rodillas.",
+   "Cerrá las piernas.",
+   "Abrí despacio."
+  ],
+  "tip": "Controlá la vuelta: es donde más se trabaja.",
+  "images": [
+   "ex/aductores-0.jpg",
+   "ex/aductores-1.jpg"
+  ]
+ },
+ {
+  "id": "gemelos-pie",
+  "name": "Gemelos de pie",
+  "pattern": "gemelos",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Gemelos"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Apoyá la punta de los pies en el borde, hombros bajo las almohadillas.",
+   "Subí en puntas de pie lo más alto posible.",
+   "Bajá hasta estirar bien."
+  ],
+  "tip": "Hacé una pausa abajo para no rebotar.",
+  "images": [
+   "ex/gemelos-pie-0.jpg",
+   "ex/gemelos-pie-1.jpg"
+  ]
+ },
+ {
+  "id": "gemelos-mancuerna",
+  "name": "Gemelos de pie con mancuernas",
+  "pattern": "gemelos",
+  "equipment": "Mancuernas",
+  "type": "aislamiento",
+  "primary": [
+   "Gemelos"
+  ],
+  "secondary": [],
+  "level": "intermediate",
+  "steps": [
+   "De pie con una mancuerna en cada mano, la punta de los pies sobre un disco o escalón.",
+   "Subí en puntas de pie.",
+   "Bajá hasta estirar."
+  ],
+  "tip": "Sirve en cualquier lugar, sin máquina.",
+  "images": [
+   "ex/gemelos-mancuerna-0.jpg",
+   "ex/gemelos-mancuerna-1.jpg"
+  ]
+ },
+ {
+  "id": "gemelos-sentado",
+  "name": "Gemelos sentado",
+  "pattern": "gemelos",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Gemelos"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Sentate con la almohadilla sobre los muslos y las puntas en el borde.",
+   "Subí los talones.",
+   "Bajá estirando."
+  ],
+  "tip": "Con rodilla flexionada trabaja más el sóleo.",
+  "images": [
+   "ex/gemelos-sentado-0.jpg",
+   "ex/gemelos-sentado-1.jpg"
+  ]
+ },
+ {
+  "id": "gemelos-prensa",
+  "name": "Gemelos en prensa",
+  "pattern": "gemelos",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Gemelos"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Sentado en la prensa, apoyá solo la punta de los pies en la plataforma.",
+   "Empujá con las puntas.",
+   "Volvé estirando."
+  ],
+  "tip": "Alternativa cuando la máquina de gemelos está ocupada.",
+  "images": [
+   "ex/gemelos-prensa-0.jpg",
+   "ex/gemelos-prensa-1.jpg"
+  ]
+ },
+ {
+  "id": "crunch",
+  "name": "Abdominales (crunch)",
+  "pattern": "crunch",
+  "equipment": "Peso corporal",
+  "type": "aislamiento",
+  "primary": [
+   "Abdominales"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Acostado boca arriba con rodillas flexionadas.",
+   "Despegá los hombros del piso contrayendo el abdomen.",
+   "Bajá despacio."
+  ],
+  "tip": "No tires del cuello con las manos.",
+  "images": [
+   "ex/crunch-0.jpg",
+   "ex/crunch-1.jpg"
+  ]
+ },
+ {
+  "id": "crunch-polea",
+  "name": "Crunch en polea",
+  "pattern": "crunch",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Abdominales"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "De rodillas frente a la polea alta, soga a los costados de la cabeza.",
+   "Flexioná el torso llevando los codos a los muslos.",
+   "Volvé controlado."
+  ],
+  "tip": "Permite sumar carga progresivamente.",
+  "images": [
+   "ex/crunch-polea-0.jpg",
+   "ex/crunch-polea-1.jpg"
+  ]
+ },
+ {
+  "id": "crunch-maquina",
+  "name": "Abdominales en máquina",
+  "pattern": "crunch",
+  "equipment": "Máquina",
+  "type": "aislamiento",
+  "primary": [
+   "Abdominales"
+  ],
+  "secondary": [],
+  "level": "intermediate",
+  "steps": [
+   "Sentate y agarrá las manijas.",
+   "Flexioná el torso hacia adelante.",
+   "Volvé despacio."
+  ],
+  "tip": "Fácil de controlar y de progresar.",
+  "images": [
+   "ex/crunch-maquina-0.jpg",
+   "ex/crunch-maquina-1.jpg"
+  ]
+ },
+ {
+  "id": "plancha",
+  "name": "Plancha",
+  "pattern": "plancha",
+  "equipment": "Peso corporal",
+  "type": "aislamiento",
+  "primary": [
+   "Abdominales"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Apoyá antebrazos y puntas de pie, cuerpo recto.",
+   "Apretá abdomen y glúteos.",
+   "Mantené la posición el tiempo indicado."
+  ],
+  "tip": "En \"reps\" anotá los segundos que aguantaste.",
+  "images": [
+   "ex/plancha-0.jpg",
+   "ex/plancha-1.jpg"
+  ]
+ },
+ {
+  "id": "elevacion-piernas",
+  "name": "Elevación de piernas colgado",
+  "pattern": "elevacion-piernas",
+  "equipment": "Peso corporal",
+  "type": "aislamiento",
+  "primary": [
+   "Abdominales"
+  ],
+  "secondary": [],
+  "level": "expert",
+  "steps": [
+   "Colgate de la barra.",
+   "Subí las piernas (rectas o flexionadas) sin balancearte.",
+   "Bajá controlado."
+  ],
+  "tip": "Empezá con rodillas flexionadas si te cuesta.",
+  "images": [
+   "ex/elevacion-piernas-0.jpg",
+   "ex/elevacion-piernas-1.jpg"
+  ]
+ },
+ {
+  "id": "elevacion-piernas-banco",
+  "name": "Elevación de piernas acostado",
+  "pattern": "elevacion-piernas",
+  "equipment": "Banco",
+  "type": "aislamiento",
+  "primary": [
+   "Abdominales"
+  ],
+  "secondary": [],
+  "level": "beginner",
+  "steps": [
+   "Acostate en un banco agarrándote atrás de la cabeza.",
+   "Subí las piernas hasta la vertical.",
+   "Bajá sin apoyar."
+  ],
+  "tip": "Mantené la espalda baja pegada al banco.",
+  "images": [
+   "ex/elevacion-piernas-banco-0.jpg",
+   "ex/elevacion-piernas-banco-1.jpg"
+  ]
+ },
+ {
+  "id": "rueda-abdominal",
+  "name": "Rueda abdominal",
+  "pattern": "plancha",
+  "equipment": "Otro",
+  "type": "compuesto",
+  "primary": [
+   "Abdominales"
+  ],
+  "secondary": [
+   "Hombros"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "De rodillas, agarrá la rueda.",
+   "Rodá hacia adelante estirando el cuerpo sin arquear la espalda.",
+   "Volvé contrayendo el abdomen."
+  ],
+  "tip": "Avanzá solo hasta donde puedas volver con buena técnica.",
+  "images": [
+   "ex/rueda-abdominal-0.jpg",
+   "ex/rueda-abdominal-1.jpg"
+  ]
+ },
+ {
+  "id": "pallof",
+  "name": "Press Pallof",
+  "pattern": "rotacion",
+  "equipment": "Polea",
+  "type": "aislamiento",
+  "primary": [
+   "Abdominales"
+  ],
+  "secondary": [
+   "Pecho",
+   "Hombros",
+   "Tríceps"
+  ],
+  "level": "beginner",
+  "steps": [
+   "De costado a la polea a la altura del pecho, agarrá con ambas manos.",
+   "Estirá los brazos hacia adelante sin dejar que te gire.",
+   "Volvé al pecho."
+  ],
+  "tip": "Entrena el abdomen para resistir la rotación.",
+  "images": [
+   "ex/pallof-0.jpg",
+   "ex/pallof-1.jpg"
+  ]
+ },
+ {
+  "id": "russian-twist",
+  "name": "Giros rusos",
+  "pattern": "rotacion",
+  "equipment": "Peso corporal",
+  "type": "aislamiento",
+  "primary": [
+   "Abdominales"
+  ],
+  "secondary": [
+   "Zona lumbar"
+  ],
+  "level": "intermediate",
+  "steps": [
+   "Sentado con el torso inclinado atrás y los pies apoyados o elevados.",
+   "Girá el torso a un lado y al otro.",
+   "Repetí controlado."
+  ],
+  "tip": "Podés sostener un disco para sumar dificultad.",
+  "images": [
+   "ex/russian-twist-0.jpg",
+   "ex/russian-twist-1.jpg"
+  ]
+ },
+ {
+  "id": "lenador",
+  "name": "Leñador en polea",
+  "pattern": "rotacion",
+  "equipment": "Polea",
+  "type": "compuesto",
+  "primary": [
+   "Abdominales"
+  ],
+  "secondary": [
+   "Hombros"
+  ],
+  "level": "beginner",
+  "steps": [
+   "De costado a la polea alta, agarrá con ambas manos.",
+   "Llevá el agarre en diagonal hacia la rodilla contraria girando el torso.",
+   "Volvé controlado."
+  ],
+  "tip": "Gira con el torso y la cadera, no solo con los brazos.",
+  "images": [
+   "ex/lenador-0.jpg",
+   "ex/lenador-1.jpg"
+  ]
+ }
+]
