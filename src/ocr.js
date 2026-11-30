@@ -18,11 +18,33 @@ async function getWorker() {
     workerPromise = (async () => {
       const { createWorker } = await import('tesseract.js');
       const base = new URL('ocr/', document.baseURI).href;
+      // Datos del idioma español (comprimidos), incluidos en la app.
+      // La vista previa web no sirve archivos .gz: ahí se usa una copia con otro nombre
+      // y se deja en la caché que Tesseract revisa antes de descargar.
+      let data = null;
+      for (const name of ['spa.traineddata.gz', 'spa-traineddata.wasm']) {
+        const r = await fetch(base + name).catch(() => null);
+        if (r && r.ok) {
+          const d = new Uint8Array(await r.arrayBuffer());
+          // Algunos servidores devuelven una página HTML en lugar de un error, o lo descomprimen solos.
+          if (d.length > 100000 && d[0] !== 0x3c) {
+            data = d;
+            break;
+          }
+        }
+      }
+      if (!data) throw new Error('Faltan los datos del idioma');
+      try {
+        const { set } = await import('idb-keyval');
+        await set('./spa.traineddata', data);
+      } catch {
+        /* sin caché: Tesseract lo descarga de langPath */
+      }
       return createWorker('spa', 1, {
-        workerPath: base + 'worker.min.js',
-        corePath: base + (hasSimd() ? 'tesseract-core-simd-lstm.wasm.js' : 'tesseract-core-lstm.wasm.js'),
         langPath: base.replace(/\/$/, ''),
         gzip: true,
+        workerPath: base + 'worker.min.js',
+        corePath: base + (hasSimd() ? 'tesseract-core-simd-lstm.wasm.js' : 'tesseract-core-lstm.wasm.js'),
         workerBlobURL: false,
         logger: (m) => progressCb && progressCb(m),
       });
